@@ -9,7 +9,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/darshan568](https://github.com/darshan568)
 
-- 📫 How to reach me **darshan.sathish@cognizant.com**
+- 📫 How to reach me **ssmdarshan@gmail.com**
 
 - ⚡ Fun fact **Anime love**
 
